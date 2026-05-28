@@ -27,7 +27,7 @@ An aspiring Software Engineer currently pursuing a Diploma in Software Engineeri
 ### 📂 Featured Projects
 
 - **Point of Sale (POS) System** - A desktop application built to streamline retail transactions and sales tracking. *(Tech: Python)*
-- **Hardware Inventory Management System** - A management system tailored for hardware stores to track and manage stock efficiently. *(Tech: C# - In Progress)*
+- **Hardware Inventory Management System** - A management system tailored for hardware stores to track and manage stock efficiently. *(Tech JAVA)*
 
 ---
 
