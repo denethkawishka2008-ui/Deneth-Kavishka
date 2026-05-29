@@ -1,3 +1,5 @@
+<img width="200" height="200" alt="Dk logo" src="https://github.com/user-attachments/assets/b1915079-4df9-46fc-bc0e-14547052f145" />
+
 # Hi there, I'm Deneth Kawishka 💻
 
 An aspiring Software Engineer currently pursuing a Diploma in Software Engineering. I love building clean, functional, and efficient applications while continuously expanding my technical skill set.
